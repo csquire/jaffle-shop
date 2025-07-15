@@ -1,0 +1,1 @@
+SELECT * FROM DBT_INFRA_SANDBOX.ACCT.EVENTS WHERE timestamp > dateadd(hour, -9000, current_timestamp())
